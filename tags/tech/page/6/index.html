@@ -76,6 +76,61 @@
     <main id="main">
       
   
+    <article id="post-hello-proxmox" class="post" itemscope itemtype="http://schema.org/Article">
+  
+
+  <header class="entry-header">
+    
+      
+  
+    <h2 itemprop="name" class="entry-title">
+      <a class="article-title" href="/hello-proxmox/">Привет Proxmox!</a>
+    </h2>
+  
+
+
+    
+  </header>
+  <footer class="entry-meta-header">
+    <span class="meta-elements date">
+      <a href="/hello-proxmox/" class="article-date">
+  <time datetime="2015-06-02T22:32:22.000Z" itemprop="datePublished">июнь 2 2015</time>
+</a>
+    </span>
+  </footer>
+  
+  <div class="entry-content" itemprop="description">
+    
+    
+      <p>Признаться честно давненько я хотел целый выделенный сервер порезать на виртуалки, но все не представлялась возможность. В итоге сегодня довольно быстро разобрался с Proxmox и уже поднял на нем VM и OpenVZ-контейнеры.<br>Как оказалось там все просто - единственная загвоздка это настройка сети у виртуальных машин и проброс портов наружу.<br>Так как на сервере всего один ip наружу я решил пробрасывать только самые нужные порты у машин. Доступ через HTTP разруливается Nginx’ом который в зависимости от запрошенного хоста проксирует запрос на машинки которые находятся во внутренней подсети.<br>Пока все бегает довольно быстро. Быть может как-нибудь позже еще напишу о своем опыте использования данного софта.<br>В настройке мне сильно помогли вот эти материалы:</p>
+<p><a href="http://fresh-flow.ru/ustanovka-proxmox-3-2-iz-korobki-i-nastrojka-seti/">http://fresh-flow.ru/ustanovka-proxmox-3-2-iz-korobki-i-nastrojka-seti/</a><br><a href="http://habrahabr.ru/post/210460/">http://habrahabr.ru/post/210460/</a><br><a href="https://www.linode.com/docs/networking/linux-static-ip-configuration">https://www.linode.com/docs/networking/linux-static-ip-configuration</a><br><a href="http://www.iezzi.ch/archives/671">http://www.iezzi.ch/archives/671</a></p>
+
+    
+  </div>
+  
+
+  <footer class="entry-footer">
+    <div class="entry-meta-footer">
+      <div class="category">
+        
+      </div>
+      <div class="tags">
+        
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/kvm/" rel="tag">kvm</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/openvz/" rel="tag">openvz</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/tech/" rel="tag">tech</a></li></ul>
+
+      </div>
+    </div>
+  </footer>
+  
+</article>
+
+
+  <hr class="article-devider">
+
+
+
+
+  
     <article id="post-telegram-club" class="post" itemscope itemtype="http://schema.org/Article">
   
 
